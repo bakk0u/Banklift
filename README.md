@@ -1,4 +1,4 @@
-# BankLift 2 · Who should receive the next offer?
+# BankLift · Who should receive the next offer?
 
 **A model can find likely buyers without showing that a message changes their minds.** BankLift evaluates both questions separately, then asks what to do when contact capacity, evidence and customer behavior change.
 
