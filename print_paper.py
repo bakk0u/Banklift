@@ -14,5 +14,5 @@ with sync_playwright() as pw:
     )
     print(gaps)
     assert min(gaps) > 5
-    p.pdf(path="BankLift2.pdf", prefer_css_page_size=True, print_background=True)
+    p.pdf(path="BankLift.pdf", prefer_css_page_size=True, print_background=True)
     b.close()

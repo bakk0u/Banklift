@@ -24,4 +24,4 @@ jobs:
           path: |
             results/
             outputs/
-            BankLift2.html
+            BankLift.html

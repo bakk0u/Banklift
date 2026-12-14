@@ -91,7 +91,7 @@ def audit(action, n):
 
 @app.get("/")
 def home():
-    return FileResponse("BankLift2.html")
+    return FileResponse("BankLift.html")
 
 
 @app.get("/health")

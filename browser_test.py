@@ -11,7 +11,7 @@ with sync_playwright() as pw:
         p = b.new_page(viewport={"width": width, "height": 960})
         errors = []
         p.on("pageerror", lambda e: errors.append(str(e)))
-        p.goto(Path("BankLift2.html").resolve().as_uri())
+        p.goto(Path("BankLift.html").resolve().as_uri())
         p.wait_for_timeout(350)
         assert not errors, errors
         for i in range(6):

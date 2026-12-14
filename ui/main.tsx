@@ -539,7 +539,7 @@ function App() {
     <>
       <header>
         <div className="brand">
-          <em>↗</em> BankLift <small>02</small>
+          <em>↗</em> BankLift
         </div>
         <span>ANAS BAKKOURY &nbsp; / &nbsp; ML RESEARCH</span>
       </header>

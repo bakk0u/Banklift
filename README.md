@@ -2,7 +2,7 @@
 
 **A model can find likely buyers without showing that a message changes their minds.** BankLift evaluates both questions separately, then asks what to do when contact capacity, evidence and customer behavior change.
 
-[Research paper](BankLift2.pdf) · [57-second walkthrough](BankLift2.mp4) · [Offline dashboard](BankLift2.html) · [Analysis protocol](PROTOCOL.md) · [Banking appendix](BANKING.md)
+[Research paper](BankLift.pdf) · [57-second walkthrough](BankLift.mp4) · [Offline dashboard](BankLift.html) · [Analysis protocol](PROTOCOL.md) · [Banking appendix](BANKING.md)
 
 ![BankLift offline dashboard](preview.png)
 
@@ -18,7 +18,7 @@
 
 ## See the results without setup
 
-Download and open BankLift2.html in a modern browser. It contains the charts and study summaries and makes no service calls. File previews that disable JavaScript may show a blank page. The optimizer displays 27 precomputed budget, capacity and conversion-value combinations. The profile explorer uses 108 hypothetical profiles. No emails are sent.
+Download and open BankLift.html in a modern browser. It contains the charts and study summaries and makes no service calls. File previews that disable JavaScript may show a blank page. The optimizer displays 27 precomputed budget, capacity and conversion-value combinations. The profile explorer uses 108 hypothetical profiles. No emails are sent.
 
 ## Reproduce from the archive or a Git checkout
 

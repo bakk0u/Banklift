@@ -57,7 +57,7 @@ def build():
         (ui / f).read_text()
         for f in ["node_modules/plotly.js-basic-dist-min/plotly-basic.min.js", "app.js"]
     ).replace("</script", "<\\/script")
-    Path("BankLift2.html").write_text(
+    Path("BankLift.html").write_text(
         '<!doctype html><html lang="en"><meta charset="utf-8"><title>BankLift · Decision study</title><meta name="viewport" content="width=device-width, initial-scale=1"><style>'
         + (ui / "style.css").read_text()
         + '</style><div id="root"></div><script>const D='

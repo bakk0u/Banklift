@@ -95,7 +95,7 @@ def page(section, title, body):
 page(
     "Executive findings",
     "Who should receive the next offer?",
-    '<div class="by">Anas Bakkoury · TU Darmstadt &nbsp; / &nbsp; BankLift 2.0</div>'
+    '<div class="by">Anas Bakkoury · TU Darmstadt &nbsp; / &nbsp; BankLift</div>'
     + note(
         "A simple history rule nearly matched the bank model. In a separate randomized retail trial, email increased conversions on average, but the causal model did not show a reliable targeting advantage."
     )
@@ -507,7 +507,7 @@ Path("paper.html").write_text(
     + css
     + "</style>"
     + "".join(
-        f"<section><header><span>BankLift &nbsp; / &nbsp; 02</span><span>{s}</span></header><h1>{t}</h1>{body}<footer><span>Anas Bakkoury · Decision study</span><span>{i:02} / {len(pages)}</span></footer></section>"
+        f"<section><header><span>BankLift</span><span>{s}</span></header><h1>{t}</h1>{body}<footer><span>Anas Bakkoury · Decision study</span><span>{i:02} / {len(pages)}</span></footer></section>"
         for i, (s, t, body) in enumerate(pages, 1)
     )
 )

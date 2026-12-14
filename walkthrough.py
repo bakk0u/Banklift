@@ -9,7 +9,7 @@ from playwright.sync_api import sync_playwright
 with sync_playwright() as pw:
     b = pw.chromium.launch(executable_path=os.getenv("CHROME"))
     p = b.new_page(viewport={"width": 1360, "height": 1000})
-    p.goto(Path("BankLift2.html").resolve().as_uri())
+    p.goto(Path("BankLift.html").resolve().as_uri())
     p.add_style_tag(content=".bar i{transition:none} *{cursor:none}")
     proc = subprocess.Popen(
         [
@@ -35,7 +35,7 @@ with sync_playwright() as pw:
             "17",
             "-movflags",
             "+faststart",
-            "BankLift2.mp4",
+            "BankLift.mp4",
         ],
         stdin=subprocess.PIPE,
     )

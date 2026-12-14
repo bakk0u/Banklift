@@ -1,4 +1,4 @@
-# Verification record · BankLift 2.0
+# Verification record · BankLift
 
 ## What ran
 
@@ -16,3 +16,7 @@ No external deployment, hosted GitHub Actions job, Docker build, German customer
 ## CV wording
 
 Built a reproducible campaign evaluation pipeline spanning 41,188 bank records and a 64,000-customer randomized email trial. Achieved 1.84× historical subscriber lift at 10% capacity and quantified why a causal forest showed no clear advantage over CatBoost using paired bootstrap intervals.
+
+## Naming update
+
+The project and its published files use the name BankLift. The analysis plan's title was updated for this rename. Its experimental design and the reported results are unchanged. Git history preserves the original plan and digest.
