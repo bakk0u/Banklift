@@ -4,6 +4,7 @@ import hashlib
 import json
 import urllib.request
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 import joblib
 import numpy as np
@@ -31,12 +32,19 @@ assets = {
 def asset(i):
     key = list(assets)[i]
     p = Path("data") / Path(key).name
-    if not p.exists():
+    if p.exists() and hashlib.sha256(p.read_bytes()).hexdigest() == assets[key]:
+        return p
+
+    p.parent.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(dir=p.parent) as tmp:
+        download = Path(tmp) / p.name
         urllib.request.urlretrieve(
-            "https://github.com/maks-sh/scikit-uplift-data/releases/download/" + key, p
+            "https://github.com/maks-sh/scikit-uplift-data/releases/download/" + key,
+            download,
         )
-    if hashlib.sha256(p.read_bytes()).hexdigest() != assets[key]:
-        raise ValueError("Invalid data")
+        if hashlib.sha256(download.read_bytes()).hexdigest() != assets[key]:
+            raise ValueError(f"Checksum mismatch for {p.name}")
+        download.replace(p)
     return p
 
 

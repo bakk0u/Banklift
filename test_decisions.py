@@ -1,5 +1,7 @@
+import hashlib
 import itertools
 import json
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
@@ -8,6 +10,7 @@ from fastapi.testclient import TestClient
 from hypothesis import given, settings
 from hypothesis import strategies as st
 
+import trial as trial_module
 from policy import allocate
 from replay import drift, ece
 from service import Profile, app
@@ -139,3 +142,35 @@ def test_zero_budget():
 
 def test_repro():
     verify()
+
+
+def test_dashboard_route():
+    response = client.get("/")
+    assert response.status_code == 200
+    assert response.content == Path("BankLift.html").read_bytes()
+
+
+def test_download_repairs_corrupt_cache(tmp_path, monkeypatch):
+    payload = b"verified fixture"
+    key = "test/input.gz"
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(trial_module, "assets", {key: hashlib.sha256(payload).hexdigest()})
+    cached = Path("data/input.gz")
+    cached.parent.mkdir()
+    cached.write_bytes(b"partial download")
+
+    def get_bad(_url, destination):
+        destination.write_bytes(b"bad response")
+
+    monkeypatch.setattr(trial_module.urllib.request, "urlretrieve", get_bad)
+    with pytest.raises(ValueError, match="Checksum mismatch"):
+        trial_module.asset(0)
+    assert cached.read_bytes() == b"partial download"
+
+    def get_good(_url, destination):
+        destination.write_bytes(payload)
+
+    monkeypatch.setattr(trial_module.urllib.request, "urlretrieve", get_good)
+    assert trial_module.asset(0).read_bytes() == payload
+    monkeypatch.setattr(trial_module.urllib.request, "urlretrieve", get_bad)
+    assert trial_module.asset(0).read_bytes() == payload

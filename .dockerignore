@@ -12,3 +12,4 @@ data/*.gz
 ops/api.log
 .monitor/
 .browser/
+ui/app.js

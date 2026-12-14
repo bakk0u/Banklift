@@ -22,7 +22,7 @@ Download and open BankLift.html in a modern browser. It contains the charts and 
 
 ## Reproduce from the archive or a Git checkout
 
-Use Linux x86-64, Python 3.12, GNU Make, libgomp and internet access to PyPI and GitHub Releases. Run the following in the project root. On a freshly extracted archive, first run `sha256sum -c SHA256SUMS`. Rebuilding changes generated files and timings. Checksums check integrity, not authorship. Never unpickle an untrusted model. The pipeline retrains before loading its own artifacts.
+Use Linux x86-64, Python 3.12, GNU Make, libgomp and internet access to PyPI and GitHub Releases. Run the following in the project root. On a fresh checkout, first run `sha256sum -c SHA256SUMS`. Rebuilding changes generated files and timings. Checksums check integrity, not authorship. Never unpickle an untrusted model. The pipeline retrains before loading its own artifacts.
 
 ```bash
 python3.12 -m venv .venv
@@ -35,7 +35,7 @@ make api
 
 Open http://127.0.0.1:8000 for the dashboard, /docs for interactive scoring and planning, /metrics for Prometheus or /health for loaded model names. Use `make demo` separately to open the banking appendix in Streamlit on port 8501. These are local research services without public authentication or rate limiting. Keep them on localhost.
 
-The archive contains the fitted banking and email models. They are ignored by Git. The original UCI ZIP is included. The two email and advertising data files are fetched on first use and verified against SHA-256. For offline execution after dependency installation, place the two exact gzip files in data/ in advance. No private customer files are needed.
+The repository includes the fitted banking and email models for the published study. Training regenerates them. The original UCI ZIP is included. The two email and advertising data files are fetched on first use and verified against SHA-256. For offline execution after dependency installation, place the two exact gzip files in data/ in advance. No private customer files are needed.
 
 | File | Source and verification |
 |---|---|
@@ -47,7 +47,7 @@ The two mirror checksums are in trial.py. The release files matched the correspo
 
 ## Where the evidence lives
 
-Run Make sequentially. The following modules are independently inspectable.
+Make runs the stages in order, even when invoked with parallel jobs. The following modules are independently inspectable.
 
 | Stage | Implementation | Evidence |
 |---|---|---|
@@ -59,7 +59,7 @@ Run Make sequentially. The following modules are independently inspectable.
 | Historical monitoring | replay.py | outputs/strategies.csv, replay.csv, alarms.json |
 | Scale | scale.py | outputs/scale.json |
 | Service and UI | service.py, ui/main.tsx | Local FastAPI, React and Plotly interface |
-| Regression | verify.py, test_study.py, test_decisions.py | Reference values, 29 pytest cases including property-based solver checks |
+| Regression | verify.py, test_study.py, test_decisions.py | Reference values, 31 pytest cases including property-based solver checks |
 
 The bank grid selects within each family on validation Lift@10%. The email grid selects using validation DR gain at 10% only. The test shortlists are fixed before evaluating policy outcomes. Random seeds are 42 for the bank and 819 for the trial. Source order is preserved for banking. The trial uses an assignment-stratified split. The primary bootstrap resamples paired contributions conditional on the fitted policies. An assignment-stratified resampling check and unadjusted contrasts are additional diagnostics. The protocol is a local analysis plan, not third-party preregistration.
 

@@ -2,6 +2,9 @@ HOST_BIND ?= 127.0.0.1
 export OPENBLAS_NUM_THREADS=1
 export MKL_NUM_THREADS=1
 export OMP_NUM_THREADS=1
+# Study stages read files produced by earlier stages.
+.NOTPARALLEL:
+
 .PHONY: all data train evaluate test demo
 all: data train evaluate causal replay scale audit verify test
 data:
