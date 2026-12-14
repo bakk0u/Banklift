@@ -1,1 +1,14 @@
-/bin/bash: line 1: cd: /tmp/publish/BankLift2: No such file or directory
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+mlruns/
+data/*.joblib
+data/*.parquet
+.env
+.hypothesis/
+ui/node_modules/
+data/*.gz
+ops/api.log
+.monitor/
+.browser/
