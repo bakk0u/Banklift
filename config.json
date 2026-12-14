@@ -1,0 +1,5 @@
+{
+  "seed": 42, "cuts": [24713,30891,35010], "capacity": 0.1,
+  "depths": [4,6,8], "rates": [0.04,0.12], "iterations": [100,300],
+  "regularization_C": [0.01,0.1,1,10], "block_sizes": [100,300], "resamples": 1000
+}

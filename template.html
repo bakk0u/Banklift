@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>BankLift • Historical campaign study</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f2;color:#132f38;font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}main{max-width:1060px;margin:auto;padding:3vw}header,section{padding:30px 36px;border-radius:18px;margin:14px 0;background:white;break-inside:avoid}header{background:#103840;color:#fff}small,b{font-size:12px;letter-spacing:1.6px;text-transform:uppercase}header small{color:#8be3c2}h1{font-size:clamp(28px,4vw,47px);line-height:1.08;max-width:860px;margin:17px 0}h2{font-size:23px;margin:0 0 10px}p{margin:10px 0}label{display:flex;align-items:center;gap:16px;font-weight:650}input{flex:1;accent-color:#008366;min-width:40px}output{color:#00765c;font-size:23px}.row{display:grid;grid-template-columns:125px 1fr 74px 63px;gap:12px;margin:18px 0;align-items:center}.bar{height:20px;border-radius:4px;background:#edf2f2;overflow:hidden}.bar i{display:block;height:100%;transition:width .18s}strong{text-align:right}aside{background:#e8f6f0;padding:16px;border-radius:10px}table{width:100%;text-align:right;border-collapse:collapse;font-size:15px}th,td{padding:9px 4px;border-bottom:1px solid #dae4e3}td:first-child,th:first-child{text-align:left}.scroll{overflow:auto}footer{font-size:13px;padding:12px}a{color:#006651}@media(max-width:600px){header,section{padding:18px}.row{grid-template-columns:82px 1fr 49px 44px;font-size:13px;gap:5px}label{gap:5px;font-size:14px}}@media print{@page{size:A4;margin:13mm}body{font-size:13px;background:white;print-color-adjust:exact}main{padding:0}section,header{padding:16px;margin:6px 0}h1{font-size:32px}.next{break-before:page}table{font-size:13px}input{visibility:hidden}.row{margin:12px 0}}
+</style><main>
+<header><small>BankLift &nbsp; / &nbsp; Anas Bakkoury &nbsp; • &nbsp; ML study</small>
+<h1>How far does a customer’s campaign history get you?</h1>
+<p>At 10% capacity, logistic regression found 436 historical subscribers. Prioritizing customers who subscribed before would find about 432. The difference is too small to establish an advantage.</p></header>
+<section><h2>Explore contact capacity</h2>
+<label>Share selected <input id="q" type="range" min="5" max="50" value="10"><output id="pct">10%</output></label>
+<p id="info"></p><div id="rows"></div><aside id="summary"></aside>
+<p>Bars show subscribers captured out of 2,376. The last column shows lift over random selection. Tied scores receive equal selection probability, so counts can be fractional. History prioritizes prior successes and breaks ties randomly.</p></section>
+<section><h2>What the comparison supports</h2>
+<p>On the last 6,178 records, logistic regression achieved 1.84× lift at 10% capacity. The 95% block bootstrap interval was 1.66–2.00×. CatBoost trailed by 0.28 lift units, with a paired interval of −0.39 to −0.13.</p>
+<p>The history rule was added after inspecting the results. Logistic regression’s advantage over that rule was 0.017 lift units, with a paired interval of BOUNDS_HERE. A fresh period would be needed to confirm that comparison.</p>
+<p><b>Decision</b> &nbsp; Benchmark the simple rule prospectively before investing in a more complex ranker. These records show who subscribed after contact. They cannot establish how many subscriptions the calls caused.</p></section>
+<section class="next"><small>02 &nbsp; / &nbsp; Evaluation</small><h2>Ranking held up better than probability estimates</h2>
+<div class="scroll"><table><tr><th>Model</th><th>Lift@10</th><th>Recall@10</th><th>AP</th><th>ROC AUC</th><th>Brier ↓</th></tr>
+<tr><td>Random</td><td>1.00</td><td>9.99%</td><td>.385</td><td>.500</td><td>.339</td></tr>
+<tr><td>Logistic</td><td>1.84</td><td>18.35%</td><td>.555</td><td>.643</td><td>.267</td></tr>
+<tr><td>CatBoost</td><td>1.55</td><td>15.51%</td><td>.531</td><td>.640</td><td>.262</td></tr>
+<tr><td>Calibrated</td><td>1.55</td><td>15.51%</td><td>.531</td><td>.640</td><td>.291</td></tr></table></div>
+<p>AP is average precision. Random uses the development subscription rate as its constant probability. Calibration applies a sigmoid to CatBoost’s raw margin. It preserves ranks here but increases Brier loss by .028 (paired 95% interval .022–.035).</p>
+<h2>Four different customer mixes</h2>
+<table><tr><th>Chronological split</th><th>Records</th><th>Subscribed</th><th>Rate</th></tr>
+<tr><td>Training</td><td>24,713</td><td>1,188</td><td>4.81%</td></tr><tr><td>Validation</td><td>6,178</td><td>794</td><td>12.85%</td></tr><tr><td>Calibration</td><td>4,119</td><td>282</td><td>6.85%</td></tr><tr><td>Test</td><td>6,178</td><td>2,376</td><td>38.46%</td></tr></table>
+<p>Calibrated CatBoost predicted 12.36% on average in the test period. Actual subscriptions reached 38.46%. Among prior successes, the gap grew to 23.75% predicted versus 70.03% observed. Using these scores to forecast revenue would be unreliable.</p>
+<p>Re-ranking within four successive test windows gave logistic lifts of 1.67, 1.60, 1.63 and 1.40. A single ranking across the full period overstates performance for shorter campaign batches.</p>
+<h2>How the study was run</h2>
+<p>Selected four logistic and twelve CatBoost configurations by validation lift, then refit each winner on training plus validation. Only prior campaign and customer fields were used. In a separate validation experiment, including call duration inflated CatBoost lift from 1.73 to 3.57. That information arrives too late to make the decision.</p>
+<p>Intervals use 1,000 paired circular block resamples of 100 rows. Blocks of 300 gave the same qualitative conclusions. Results condition on fitted models. There are no customer identifiers to check repeated clients, exact dates to define calendar blocks, or untreated controls. The 2008–2010 Portuguese sample cannot establish current German bank performance.</p></section>
+<footer>Source &nbsp; • &nbsp; Moro, Rita &amp; Cortez, <a href="https://doi.org/10.24432/C5K306">Bank Marketing, UCI</a>, CC BY 4.0. Calculations and analysis by BankLift.</footer></main>
+<script>
+const data=DATA_HERE, q=document.querySelector('#q');
+function update(){
+const a=data.filter(d=>d.capacity==+q.value),colors=['#007d68','#4790a3','#7967a6','#9eaeb0'];
+document.querySelector('#pct').textContent=q.value+'%';
+document.querySelector('#info').textContent=a[0].selected.toLocaleString('en-US')+' of 6,178 records selected · Subscribers captured and lift';
+document.querySelector('#rows').innerHTML=a.map((d,i)=>'<div class="row"><span>'+d.model+'</span><div class="bar"><i style="width:'+100*d.recall+'%;background:'+colors[i]+'"></i></div><strong>'+d.hits.toFixed(1)+'</strong><strong>'+d.lift.toFixed(2)+'×</strong></div>').join('');
+document.querySelector('#summary').textContent='Logistic regression captures '+(100*a[0].recall).toFixed(1)+'% of subscribers. Among selected records, '+(100*a[0].precision).toFixed(1)+'% subscribed.';
+}q.oninput=update;update()
+</script></html>

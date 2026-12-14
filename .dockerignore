@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+mlruns/
+data/*.joblib
+data/*.parquet
+.env
+.hypothesis/
+ui/node_modules/
+data/*.gz
+ops/api.log
+.monitor/
+.browser/
