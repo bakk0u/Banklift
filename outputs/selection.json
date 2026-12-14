@@ -1,0 +1,120 @@
+{
+  "response": "CatBoost",
+  "uplift": "Forest",
+  "winners": {
+    "Logistic": {
+      "value": 0.29292571634142506,
+      "setting": 0
+    },
+    "CatBoost": {
+      "value": 0.8671759544441736,
+      "setting": 1
+    },
+    "S": {
+      "value": 0.8630763780420624,
+      "setting": 0
+    },
+    "T": {
+      "value": 0.7036594718354366,
+      "setting": 1
+    },
+    "X": {
+      "value": 1.1394785933839935,
+      "setting": 1
+    },
+    "Forest": {
+      "value": 1.3234770742355468,
+      "setting": 1
+    },
+    "DR": {
+      "value": 1.0403506309141357,
+      "setting": 1
+    }
+  },
+  "trials": [
+    {
+      "family": "Logistic",
+      "setting": 0,
+      "validation": 0.29292571634142506
+    },
+    {
+      "family": "Logistic",
+      "setting": 1,
+      "validation": -0.01632626680980527
+    },
+    {
+      "family": "CatBoost",
+      "setting": 0,
+      "validation": 0.8416018891270931
+    },
+    {
+      "family": "CatBoost",
+      "setting": 1,
+      "validation": 0.8671759544441736
+    },
+    {
+      "family": "S",
+      "setting": 0,
+      "validation": 0.8630763780420624
+    },
+    {
+      "family": "S",
+      "setting": 1,
+      "validation": 0.7145813796824232
+    },
+    {
+      "family": "T",
+      "setting": 0,
+      "validation": 0.4717785016051282
+    },
+    {
+      "family": "T",
+      "setting": 1,
+      "validation": 0.7036594718354366
+    },
+    {
+      "family": "X",
+      "setting": 0,
+      "validation": -0.1777556332155974
+    },
+    {
+      "family": "X",
+      "setting": 1,
+      "validation": 1.1394785933839935
+    },
+    {
+      "family": "Forest",
+      "setting": 0,
+      "validation": 0.6445480903139239
+    },
+    {
+      "family": "Forest",
+      "setting": 1,
+      "validation": 1.3234770742355468
+    },
+    {
+      "family": "DR",
+      "setting": 0,
+      "validation": 0.5746528409319667
+    },
+    {
+      "family": "DR",
+      "setting": 1,
+      "validation": 1.0403506309141357
+    }
+  ],
+  "features": [
+    "recency",
+    "history",
+    "mens",
+    "womens",
+    "newbie",
+    "zip_code_Rural",
+    "zip_code_Surburban",
+    "zip_code_Urban",
+    "channel_Multichannel",
+    "channel_Phone",
+    "channel_Web"
+  ],
+  "protocol": "44c2eeecb8e780781f2a0264d0659e75958240ceb87b19a4ba3c8cb143464f5f"
+}

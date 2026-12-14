@@ -1,0 +1,29 @@
+{
+  "bounds": [
+    -0.78212781344536,
+    0.9353981784937202
+  ],
+  "direct": [
+    {
+      "treated": 1275,
+      "events": 18,
+      "controls": 645,
+      "control_events": 5,
+      "gain": 0.6365709074327406
+    },
+    {
+      "treated": 1286,
+      "events": 19,
+      "controls": 634,
+      "control_events": 6,
+      "gain": 0.5310772159288821
+    },
+    {
+      "treated": 12808,
+      "events": 134,
+      "controls": 6392,
+      "control_events": 38,
+      "gain": 4.517279954096273
+    }
+  ]
+}

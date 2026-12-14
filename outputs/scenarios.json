@@ -1,0 +1,542 @@
+[
+  {
+    "method": "MILP",
+    "budget": 50,
+    "limit": 960,
+    "value": 10,
+    "n": 960,
+    "cost": 47.550000000000026,
+    "forecast": 66.34230091894825,
+    "estimate": 94.5258112734432
+  },
+  {
+    "method": "Greedy",
+    "budget": 50,
+    "limit": 960,
+    "value": 10,
+    "n": 960,
+    "cost": 47.550000000000026,
+    "forecast": 66.34230091894825,
+    "estimate": 94.5258112734432
+  },
+  {
+    "method": "MILP",
+    "budget": 50,
+    "limit": 960,
+    "value": 50,
+    "n": 960,
+    "cost": 49.98000000000003,
+    "forecast": 529.7010409655325,
+    "estimate": 679.939334905229
+  },
+  {
+    "method": "Greedy",
+    "budget": 50,
+    "limit": 960,
+    "value": 50,
+    "n": 812,
+    "cost": 50.00000000000002,
+    "forecast": 464.2910176044328,
+    "estimate": 208.12850575331902
+  },
+  {
+    "method": "MILP",
+    "budget": 50,
+    "limit": 960,
+    "value": 100,
+    "n": 960,
+    "cost": 49.98000000000003,
+    "forecast": 1109.3820819310652,
+    "estimate": 1409.858669810458
+  },
+  {
+    "method": "Greedy",
+    "budget": 50,
+    "limit": 960,
+    "value": 100,
+    "n": 769,
+    "cost": 49.99000000000002,
+    "forecast": 932.1129568092284,
+    "estimate": 435.7022817669731
+  },
+  {
+    "method": "MILP",
+    "budget": 50,
+    "limit": 1920,
+    "value": 10,
+    "n": 1078,
+    "cost": 49.99000000000002,
+    "forecast": 71.26935649884406,
+    "estimate": 60.873728450667414
+  },
+  {
+    "method": "Greedy",
+    "budget": 50,
+    "limit": 1920,
+    "value": 10,
+    "n": 1007,
+    "cost": 50.00000000000003,
+    "forecast": 68.72577135191307,
+    "estimate": 63.3635497727462
+  },
+  {
+    "method": "MILP",
+    "budget": 50,
+    "limit": 1920,
+    "value": 50,
+    "n": 1078,
+    "cost": 49.99000000000002,
+    "forecast": 556.3067824942203,
+    "estimate": 504.32864225333697
+  },
+  {
+    "method": "Greedy",
+    "budget": 50,
+    "limit": 1920,
+    "value": 50,
+    "n": 812,
+    "cost": 50.00000000000002,
+    "forecast": 464.2910176044328,
+    "estimate": 208.12850575331902
+  },
+  {
+    "method": "MILP",
+    "budget": 50,
+    "limit": 1920,
+    "value": 100,
+    "n": 1078,
+    "cost": 49.99000000000002,
+    "forecast": 1162.6035649884407,
+    "estimate": 1058.647284506674
+  },
+  {
+    "method": "Greedy",
+    "budget": 50,
+    "limit": 1920,
+    "value": 100,
+    "n": 769,
+    "cost": 49.99000000000002,
+    "forecast": 932.1129568092284,
+    "estimate": 435.7022817669731
+  },
+  {
+    "method": "MILP",
+    "budget": 50,
+    "limit": 3840,
+    "value": 10,
+    "n": 1078,
+    "cost": 49.99000000000002,
+    "forecast": 71.26935649884406,
+    "estimate": 60.873728450667414
+  },
+  {
+    "method": "Greedy",
+    "budget": 50,
+    "limit": 3840,
+    "value": 10,
+    "n": 1007,
+    "cost": 50.00000000000003,
+    "forecast": 68.72577135191307,
+    "estimate": 63.3635497727462
+  },
+  {
+    "method": "MILP",
+    "budget": 50,
+    "limit": 3840,
+    "value": 50,
+    "n": 1078,
+    "cost": 49.99000000000002,
+    "forecast": 556.3067824942203,
+    "estimate": 504.32864225333697
+  },
+  {
+    "method": "Greedy",
+    "budget": 50,
+    "limit": 3840,
+    "value": 50,
+    "n": 812,
+    "cost": 50.00000000000002,
+    "forecast": 464.2910176044328,
+    "estimate": 208.12850575331902
+  },
+  {
+    "method": "MILP",
+    "budget": 50,
+    "limit": 3840,
+    "value": 100,
+    "n": 1078,
+    "cost": 49.99000000000002,
+    "forecast": 1162.6035649884407,
+    "estimate": 1058.647284506674
+  },
+  {
+    "method": "Greedy",
+    "budget": 50,
+    "limit": 3840,
+    "value": 100,
+    "n": 769,
+    "cost": 49.99000000000002,
+    "forecast": 932.1129568092284,
+    "estimate": 435.7022817669731
+  },
+  {
+    "method": "MILP",
+    "budget": 100,
+    "limit": 960,
+    "value": 10,
+    "n": 960,
+    "cost": 47.550000000000026,
+    "forecast": 66.34230091894825,
+    "estimate": 94.5258112734432
+  },
+  {
+    "method": "Greedy",
+    "budget": 100,
+    "limit": 960,
+    "value": 10,
+    "n": 960,
+    "cost": 47.550000000000026,
+    "forecast": 66.34230091894825,
+    "estimate": 94.5258112734432
+  },
+  {
+    "method": "MILP",
+    "budget": 100,
+    "limit": 960,
+    "value": 50,
+    "n": 960,
+    "cost": 60.54000000000002,
+    "forecast": 540.6788107437867,
+    "estimate": 431.08956033839956
+  },
+  {
+    "method": "Greedy",
+    "budget": 100,
+    "limit": 960,
+    "value": 50,
+    "n": 960,
+    "cost": 60.54000000000002,
+    "forecast": 540.6788107437867,
+    "estimate": 431.08956033839956
+  },
+  {
+    "method": "MILP",
+    "budget": 100,
+    "limit": 960,
+    "value": 100,
+    "n": 960,
+    "cost": 63.99000000000002,
+    "forecast": 1143.3771118082564,
+    "estimate": 307.9872320423828
+  },
+  {
+    "method": "Greedy",
+    "budget": 100,
+    "limit": 960,
+    "value": 100,
+    "n": 960,
+    "cost": 63.99000000000002,
+    "forecast": 1143.3771118082564,
+    "estimate": 307.9872320423828
+  },
+  {
+    "method": "MILP",
+    "budget": 100,
+    "limit": 1920,
+    "value": 10,
+    "n": 1765,
+    "cost": 100.0,
+    "forecast": 98.79156221888002,
+    "estimate": 26.966914282772635
+  },
+  {
+    "method": "Greedy",
+    "budget": 100,
+    "limit": 1920,
+    "value": 10,
+    "n": 1759,
+    "cost": 99.97,
+    "forecast": 98.6521528194122,
+    "estimate": 13.599353384202601
+  },
+  {
+    "method": "MILP",
+    "budget": 100,
+    "limit": 1920,
+    "value": 50,
+    "n": 1765,
+    "cost": 100.0,
+    "forecast": 893.9578110944001,
+    "estimate": 534.8345714138632
+  },
+  {
+    "method": "Greedy",
+    "budget": 100,
+    "limit": 1920,
+    "value": 50,
+    "n": 1505,
+    "cost": 99.98000000000002,
+    "forecast": 806.6772502120215,
+    "estimate": 299.40364476981256
+  },
+  {
+    "method": "MILP",
+    "budget": 100,
+    "limit": 1920,
+    "value": 100,
+    "n": 1765,
+    "cost": 100.0,
+    "forecast": 1887.9156221888002,
+    "estimate": 1169.6691428277256
+  },
+  {
+    "method": "Greedy",
+    "budget": 100,
+    "limit": 1920,
+    "value": 100,
+    "n": 1456,
+    "cost": 100.00000000000001,
+    "forecast": 1665.6992780201285,
+    "estimate": 547.6540204131777
+  },
+  {
+    "method": "MILP",
+    "budget": 100,
+    "limit": 3840,
+    "value": 10,
+    "n": 1765,
+    "cost": 100.0,
+    "forecast": 98.79156221888002,
+    "estimate": 26.966914282772635
+  },
+  {
+    "method": "Greedy",
+    "budget": 100,
+    "limit": 3840,
+    "value": 10,
+    "n": 1759,
+    "cost": 99.97,
+    "forecast": 98.6521528194122,
+    "estimate": 13.599353384202601
+  },
+  {
+    "method": "MILP",
+    "budget": 100,
+    "limit": 3840,
+    "value": 50,
+    "n": 1765,
+    "cost": 100.0,
+    "forecast": 893.9578110944001,
+    "estimate": 534.8345714138632
+  },
+  {
+    "method": "Greedy",
+    "budget": 100,
+    "limit": 3840,
+    "value": 50,
+    "n": 1505,
+    "cost": 99.98000000000002,
+    "forecast": 806.6772502120215,
+    "estimate": 299.40364476981256
+  },
+  {
+    "method": "MILP",
+    "budget": 100,
+    "limit": 3840,
+    "value": 100,
+    "n": 1765,
+    "cost": 100.0,
+    "forecast": 1887.9156221888002,
+    "estimate": 1169.6691428277256
+  },
+  {
+    "method": "Greedy",
+    "budget": 100,
+    "limit": 3840,
+    "value": 100,
+    "n": 1456,
+    "cost": 100.00000000000001,
+    "forecast": 1665.6992780201285,
+    "estimate": 547.6540204131777
+  },
+  {
+    "method": "MILP",
+    "budget": 150,
+    "limit": 960,
+    "value": 10,
+    "n": 960,
+    "cost": 47.550000000000026,
+    "forecast": 66.34230091894825,
+    "estimate": 94.5258112734432
+  },
+  {
+    "method": "Greedy",
+    "budget": 150,
+    "limit": 960,
+    "value": 10,
+    "n": 960,
+    "cost": 47.550000000000026,
+    "forecast": 66.34230091894825,
+    "estimate": 94.5258112734432
+  },
+  {
+    "method": "MILP",
+    "budget": 150,
+    "limit": 960,
+    "value": 50,
+    "n": 960,
+    "cost": 60.54000000000002,
+    "forecast": 540.6788107437867,
+    "estimate": 431.08956033839956
+  },
+  {
+    "method": "Greedy",
+    "budget": 150,
+    "limit": 960,
+    "value": 50,
+    "n": 960,
+    "cost": 60.54000000000002,
+    "forecast": 540.6788107437867,
+    "estimate": 431.08956033839956
+  },
+  {
+    "method": "MILP",
+    "budget": 150,
+    "limit": 960,
+    "value": 100,
+    "n": 960,
+    "cost": 63.99000000000002,
+    "forecast": 1143.3771118082564,
+    "estimate": 307.9872320423828
+  },
+  {
+    "method": "Greedy",
+    "budget": 150,
+    "limit": 960,
+    "value": 100,
+    "n": 960,
+    "cost": 63.99000000000002,
+    "forecast": 1143.3771118082564,
+    "estimate": 307.9872320423828
+  },
+  {
+    "method": "MILP",
+    "budget": 150,
+    "limit": 1920,
+    "value": 10,
+    "n": 1920,
+    "cost": 115.5,
+    "forecast": 102.37492165964449,
+    "estimate": -61.06141789856508
+  },
+  {
+    "method": "Greedy",
+    "budget": 150,
+    "limit": 1920,
+    "value": 10,
+    "n": 1920,
+    "cost": 115.5,
+    "forecast": 102.37492165964449,
+    "estimate": -61.06141789856508
+  },
+  {
+    "method": "MILP",
+    "budget": 150,
+    "limit": 1920,
+    "value": 50,
+    "n": 1920,
+    "cost": 130.71,
+    "forecast": 991.7798338560108,
+    "estimate": 511.0520114970683
+  },
+  {
+    "method": "Greedy",
+    "budget": 150,
+    "limit": 1920,
+    "value": 50,
+    "n": 1920,
+    "cost": 130.71,
+    "forecast": 991.7798338560108,
+    "estimate": 511.0520114970683
+  },
+  {
+    "method": "MILP",
+    "budget": 150,
+    "limit": 1920,
+    "value": 100,
+    "n": 1920,
+    "cost": 132.87000000000003,
+    "forecast": 2115.3119668591535,
+    "estimate": 1138.6812767849678
+  },
+  {
+    "method": "Greedy",
+    "budget": 150,
+    "limit": 1920,
+    "value": 100,
+    "n": 1920,
+    "cost": 132.87000000000003,
+    "forecast": 2115.3119668591535,
+    "estimate": 1138.6812767849678
+  },
+  {
+    "method": "MILP",
+    "budget": 150,
+    "limit": 3840,
+    "value": 10,
+    "n": 2261,
+    "cost": 149.60000000000002,
+    "forecast": 106.07843479387381,
+    "estimate": -67.730691727379
+  },
+  {
+    "method": "Greedy",
+    "budget": 150,
+    "limit": 3840,
+    "value": 10,
+    "n": 2261,
+    "cost": 149.60000000000002,
+    "forecast": 106.07843479387381,
+    "estimate": -67.730691727379
+  },
+  {
+    "method": "MILP",
+    "budget": 150,
+    "limit": 3840,
+    "value": 50,
+    "n": 2265,
+    "cost": 150.0,
+    "forecast": 1130.3863472192595,
+    "estimate": 259.06984505026827
+  },
+  {
+    "method": "Greedy",
+    "budget": 150,
+    "limit": 3840,
+    "value": 50,
+    "n": 2217,
+    "cost": 150.0,
+    "forecast": 1112.609258789678,
+    "estimate": 259.9661710748103
+  },
+  {
+    "method": "MILP",
+    "budget": 150,
+    "limit": 3840,
+    "value": 100,
+    "n": 2265,
+    "cost": 150.0,
+    "forecast": 2410.7726944385186,
+    "estimate": 668.1396901005352
+  },
+  {
+    "method": "Greedy",
+    "budget": 150,
+    "limit": 3840,
+    "value": 100,
+    "n": 2169,
+    "cost": 150.0,
+    "forecast": 2336.4601518686873,
+    "estimate": 644.5732639995683
+  }
+]

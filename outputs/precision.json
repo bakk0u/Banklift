@@ -1,0 +1,16 @@
+{
+  "shared": 1097.0,
+  "n": 19200,
+  "discordant_events": 20,
+  "events": 172,
+  "se": 0.4599053948094742,
+  "mde": 1.2886549162561467,
+  "n_for_half": 127537,
+  "n_for_one": 31885,
+  "ipw": {
+    "estimate": 0.078125,
+    "low": -0.859375,
+    "high": 1.015625
+  },
+  "overlap_events": 14
+}

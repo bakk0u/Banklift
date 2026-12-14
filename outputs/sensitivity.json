@@ -1,0 +1,32 @@
+[
+  {
+    "multiplier": 1,
+    "batch_alert": 0.0,
+    "detected": 0.0,
+    "delay": null
+  },
+  {
+    "multiplier": 1.05,
+    "batch_alert": 0.092,
+    "detected": 0.33,
+    "delay": 1.7272727272727273
+  },
+  {
+    "multiplier": 1.1,
+    "batch_alert": 1.0,
+    "detected": 1.0,
+    "delay": 0.0
+  },
+  {
+    "multiplier": 1.15,
+    "batch_alert": 1.0,
+    "detected": 1.0,
+    "delay": 0.0
+  },
+  {
+    "multiplier": 1.25,
+    "batch_alert": 1.0,
+    "detected": 1.0,
+    "delay": 0.0
+  }
+]
